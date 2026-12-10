@@ -4,15 +4,13 @@ import { Phone, Mail, Menu, X } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
 import logoImg from '../../imports/Prince_Guard_Logo__3_.png';
 import mobileNavBg from '../../imports/WhatsApp_Image_2026-05-15_at_10.48.16-1.jpeg';
+import { ChristmasAnimation } from './components/ChristmasAnimation';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
-  useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-  }, [pathname]);
-  return null;
-}
-
+ useEffect(() => {
+  setVisible(true);
+}, []);
 const scrollTop = () => window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
 
 export function Layout() {
@@ -35,7 +33,8 @@ export function Layout() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white overflow-x-hidden w-full">
-      <ScrollToTop />
+  <ScrollToTop />
+  <ChristmasAnimation />
 
       {/* Header */}
       <header style={{ backgroundColor: '#1e3080' }} className="text-white sticky top-0 z-50 shadow-lg">

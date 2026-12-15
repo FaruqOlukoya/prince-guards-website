@@ -96,14 +96,25 @@ export function ChristmasAnimation() {
             initial={{ opacity: 0, y: 35 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, delay: 0.3 }}
-            className="relative z-10 text-center px-6 max-w-3xl"
+            className="relative z-10 text-center px-6 w-full max-w-3xl"
           >
+            {/* Prince Guards Christmas Logo */}
             <motion.div
-              animate={{ rotate: [0, 5, -5, 0] }}
-              transition={{ duration: 5, repeat: Infinity }}
-              className="text-6xl md:text-8xl mb-8"
+              animate={{
+                y: [0, -8, 0],
+              }}
+              transition={{
+                duration: 4,
+                repeat: Infinity,
+                ease: 'easeInOut',
+              }}
+              className="flex justify-center mb-5 md:mb-7"
             >
-              ✨
+              <img
+                src="/imports/Prince_Guards_Christmas_Edition.png"
+                alt="Prince Guards Christmas Edition"
+                className="w-auto h-auto max-w-[230px] max-h-[32vh] md:max-w-[300px] md:max-h-[38vh] object-contain drop-shadow-[0_0_25px_rgba(212,175,55,0.25)]"
+              />
             </motion.div>
 
             <p className="text-[#d4af37] tracking-[0.4em] text-xs md:text-sm mb-5 uppercase">

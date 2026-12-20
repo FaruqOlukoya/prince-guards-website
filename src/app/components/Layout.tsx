@@ -1,6 +1,7 @@
+```tsx
 import { Outlet, Link, useLocation } from 'react-router';
 import { useEffect, useState } from 'react';
-import { Phone, Mail, Menu, X } from 'lucide-react';
+import { Phone, Mail, Menu, X, ShieldCheck } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
 import logoImg from '../../imports/Prince_Guard_Logo__3_.png';
 import mobileNavBg from '../../imports/WhatsApp_Image_2026-05-15_at_10.48.16-1.jpeg';
@@ -18,6 +19,8 @@ function ScrollToTop() {
 
 const scrollTop = () =>
   window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+
+const SECUREOPS_URL = 'https://secureops.theprinceguards.com';
 
 export function Layout() {
   const location = useLocation();
@@ -91,6 +94,15 @@ export function Layout() {
                   {label}
                 </Link>
               ))}
+
+              {/* Staff Portal Button */}
+              <a
+                href={SECUREOPS_URL}
+                className="inline-flex items-center gap-2 bg-[#d4af37] text-[#1e3080] px-5 py-2.5 rounded-md font-semibold text-sm hover:bg-white transition-colors duration-200 shadow-md"
+              >
+                <ShieldCheck className="w-4 h-4" />
+                Staff Portal
+              </a>
             </nav>
 
             {/* Mobile Hamburger */}
@@ -98,6 +110,7 @@ export function Layout() {
               className="md:hidden text-white p-2 rounded-md z-50 relative"
               onClick={() => setMenuOpen(prev => !prev)}
               aria-label="Toggle menu"
+              aria-expanded={menuOpen}
             >
               {menuOpen ? (
                 <X className="w-7 h-7" />
@@ -152,6 +165,16 @@ export function Layout() {
                   {label}
                 </Link>
               ))}
+
+              {/* Staff Portal Mobile Button */}
+              <a
+                href={SECUREOPS_URL}
+                onClick={closeMenu}
+                className="w-full flex items-center justify-center gap-3 text-center py-4 text-xl font-bold rounded-xl bg-[#d4af37] text-[#1e3080] hover:bg-white transition-all duration-200 shadow-lg"
+              >
+                <ShieldCheck className="w-6 h-6" />
+                Staff Portal
+              </a>
 
               {/* Divider */}
               <div className="w-24 h-1 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent opacity-70 my-2" />
@@ -249,3 +272,4 @@ export function Layout() {
     </div>
   );
 }
+```

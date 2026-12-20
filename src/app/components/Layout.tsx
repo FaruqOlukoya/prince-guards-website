@@ -1,4 +1,3 @@
-```tsx
 import { Outlet, Link, useLocation } from 'react-router';
 import { useEffect, useState } from 'react';
 import { Phone, Mail, Menu, X, ShieldCheck } from 'lucide-react';
@@ -85,11 +84,11 @@ export function Layout() {
                   key={to}
                   to={to}
                   onClick={scrollTop}
-                  className={`transition-colors font-medium ${
+                  className={
                     isActive(to)
-                      ? 'text-[#d4af37] font-semibold'
-                      : 'text-white hover:text-[#d4af37]'
-                  }`}
+                      ? 'transition-colors font-medium text-[#d4af37] font-semibold'
+                      : 'transition-colors font-medium text-white hover:text-[#d4af37]'
+                  }
                 >
                   {label}
                 </Link>
@@ -272,4 +271,3 @@ export function Layout() {
     </div>
   );
 }
-```

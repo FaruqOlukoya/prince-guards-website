@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "packageManager": "pnpm@10.34.3",
   "scripts": {
     "build": "vite build"
   },
@@ -57,7 +58,7 @@
     "react-popper": "2.3.0",
     "react-resizable-panels": "2.1.7",
     "react-responsive-masonry": "2.7.1",
-    "react-router": "7.13.0",
+    "react-router": "7.18.5",
     "react-slick": "0.31.0",
     "recharts": "2.15.2",
     "sonner": "2.0.3",
@@ -66,14 +67,24 @@
     "vaul": "1.1.2"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.1.12",
+    "@tailwindcss/vite": "4.1.18",
     "@vitejs/plugin-react": "4.7.0",
-    "tailwindcss": "4.1.12",
-    "vite": "6.3.5"
+    "tailwindcss": "4.1.18",
+    "vite": "6.4.6"
   },
   "pnpm": {
     "overrides": {
-      "vite": "6.3.5"
+      "@babel/core@7": "^7.29.6",
+      "baseline-browser-mapping@2": "^2.11.0",
+      "browserslist@4": "^4.28.7",
+      "lodash@4": "^4.18.0",
+      "nanoid@3": "^3.3.18",
+      "picomatch@4": "^4.0.4",
+      "postcss@8": "^8.5.23",
+      "rollup@4": "^4.59.0",
+      "semver@6": "^6.3.2",
+      "source-map-js@1": "^1.2.2",
+      "yaml@1": "^1.10.3"
     }
   }
 }
